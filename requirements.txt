@@ -1,0 +1,2 @@
+Django==6.1.3
+django-taggit==7.0.0
