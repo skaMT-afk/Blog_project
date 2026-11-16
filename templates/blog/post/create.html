@@ -1,0 +1,13 @@
+{% extends "blog/base.html" %}
+{% load django_bootstrap5 %}
+
+{% block title %}New post{% endblock %}
+
+{% block content %}
+    <h1>New post</h1>
+    <form method="post">
+        {% csrf_token %}
+        {% bootstrap_form form %}
+        <button type="submit" class="btn btn-primary">Publish</button>
+    </form>
+{% endblock %}
